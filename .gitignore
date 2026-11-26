@@ -1,0 +1,11 @@
+# Environment and local secrets
+.env
+.env.*
+*.local
+*.secret
+*.secrets
+local-secrets/
+secrets/
+*.pem
+*.key
+*.pfx
